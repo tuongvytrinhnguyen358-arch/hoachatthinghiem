@@ -1,0 +1,8 @@
+{
+  "name": "Remix Mô phỏng 3D 6 Hóa Chất KHTN (Hình 1.6)",
+  "description": "Mô-đun mô phỏng 3D tương tác PBR 6 lọ hóa chất thí nghiệm chuẩn SGK KHTN chia theo 3 thể Rắn – Lỏng – Khí với nhãn sắc nét và thông tin khoa học chi tiết.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
